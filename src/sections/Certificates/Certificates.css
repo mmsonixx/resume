@@ -1,0 +1,106 @@
+
+.certificates__heading {
+  margin-bottom: 35px;
+}
+
+.certificates__subtitle {
+  color: #a78bfa;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.certificates__title {
+  font-size: 42px;
+  margin: 12px 0;
+}
+
+.certificates__title span {
+  color: #a78bfa;
+}
+
+.certificates__description {
+  color: #a1a1aa;
+  font-size: 14px;
+}
+
+.certificates__card {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+
+  padding: 28px;
+  background: #19191f;
+  border: 1px solid #30303a;
+  border-radius: 12px;
+}
+
+.certificates__icon {
+  width: 65px;
+  height: 65px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #a78bfa;
+  background: #292338;
+  border-radius: 12px;
+  font-size: 28px;
+}
+
+.certificates__info {
+  flex: 1;
+}
+
+.certificates__info h3 {
+  font-size: 19px;
+  margin-bottom: 5px;
+}
+
+.certificates__info p {
+  color: #a1a1aa;
+  font-size: 14px;
+}
+
+.certificates__info span {
+  display: block;
+  margin-top: 8px;
+  color: #a78bfa;
+  font-size: 12px;
+}
+
+.certificates__button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 11px 18px;
+  border: 1px solid #a78bfa;
+  border-radius: 8px;
+
+  color: #a78bfa;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.certificates__button:hover {
+  background: #a78bfa;
+  color: #101014;
+}
+
+@media (max-width: 600px) {
+  .certificates__card {
+    flex-wrap: wrap;
+  }
+
+  .certificates__button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .certificates__title {
+    font-size: 34px;
+  }
+}

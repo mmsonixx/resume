@@ -1,0 +1,78 @@
+
+.skills__heading {
+  margin-bottom: 40px;
+}
+
+.skills__subtitle {
+  color: #a78bfa;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.skills__title {
+  font-size: 42px;
+  margin-top: 12px;
+}
+
+.skills__title span {
+  color: #a78bfa;
+}
+
+.skills__content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.skills__block {
+  padding: 30px;
+  background: #19191f;
+  border: 1px solid #30303a;
+  border-radius: 12px;
+}
+
+.skills__block-title {
+  font-size: 19px;
+  margin-bottom: 22px;
+}
+
+.skills__learning-title {
+  margin-top: 30px;
+}
+
+.skills__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skills__item {
+  padding: 9px 15px;
+  color: #d4d4d8;
+  background: #292338;
+  border: 1px solid #403455;
+  border-radius: 7px;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.skills__item:hover {
+  color: #a78bfa;
+  border-color: #a78bfa;
+}
+
+.skills__item--learning {
+  color: #a78bfa;
+  border-color: #a78bfa;
+}
+
+@media (max-width: 768px) {
+  .skills__content {
+    grid-template-columns: 1fr;
+  }
+
+  .skills__title {
+    font-size: 34px;
+  }
+}

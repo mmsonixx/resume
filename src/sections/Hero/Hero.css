@@ -1,0 +1,281 @@
+
+.hero {
+  position: relative;
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero__content {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.hero__info {
+  position: relative;
+  z-index: 2;
+}
+
+.hero__greeting {
+  display: inline-block;
+  color: #a78bfa;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.hero__title {
+  font-size: clamp(45px, 6vw, 76px);
+  line-height: 1.1;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.hero__title span {
+  display: block;
+  color: #a78bfa;
+}
+
+.hero__profession {
+  color: #d4d4d8;
+  font-size: clamp(20px, 3vw, 28px);
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.hero__description {
+  max-width: 550px;
+  color: #a1a1aa;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.hero__location {
+  color: #a1a1aa;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.hero__location span {
+  color: #a78bfa;
+  font-size: 19px;
+  margin-right: 5px;
+}
+
+.hero__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.hero__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  padding: 14px 25px;
+
+  background: #a78bfa;
+  color: #101014;
+
+  border: 1px solid #a78bfa;
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.hero__button:hover {
+  background: #8b5cf6;
+  border-color: #8b5cf6;
+  transform: translateY(-4px);
+}
+
+.hero__button--outline {
+  background: transparent;
+  color: #ffffff;
+}
+
+.hero__button--outline:hover {
+  background: #a78bfa;
+  color: #101014;
+}
+
+.hero__scroll {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 65px;
+
+  color: #a1a1aa;
+  font-size: 13px;
+}
+
+.hero__scroll span {
+  color: #a78bfa;
+  font-size: 20px;
+}
+
+/* Decoration */
+
+.hero__decoration {
+  position: relative;
+  min-height: 450px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero__circle {
+  position: relative;
+  z-index: 1;
+
+  width: 340px;
+  height: 340px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #a78bfa;
+  border-radius: 50%;
+
+  background: linear-gradient(
+    145deg,
+    #292338,
+    #17151f 70%
+  );
+
+  box-shadow:
+    0 0 60px rgba(167, 139, 250, 0.12),
+    inset 0 0 50px rgba(167, 139, 250, 0.08);
+}
+
+.hero__circle-name {
+  font-size: 150px;
+  line-height: 1;
+  font-weight: 800;
+  color: #a78bfa;
+}
+
+.hero__circle-text,
+.hero__circle-bottom {
+  color: #c4b5fd;
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+
+.hero__circle-bottom {
+  margin-top: 10px;
+  letter-spacing: 2px;
+}
+
+.hero__tag {
+  position: absolute;
+  z-index: 2;
+
+  padding: 12px 18px;
+
+  background: #22222b;
+  border: 1px solid #403455;
+  border-radius: 8px;
+
+  color: #c4b5fd;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.hero__tag--top {
+  top: 75px;
+  right: 0;
+}
+
+.hero__tag--bottom {
+  bottom: 75px;
+  left: 0;
+}
+
+.hero__glow {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: #8b5cf6;
+  filter: blur(150px);
+  opacity: 0.15;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .hero__content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .hero__decoration {
+    min-height: 380px;
+  }
+
+  .hero__circle {
+    width: 280px;
+    height: 280px;
+  }
+
+  .hero__circle-name {
+    font-size: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding-top: 60px;
+  }
+
+  .hero__title {
+    font-size: 43px;
+  }
+
+  .hero__profession {
+    font-size: 20px;
+  }
+
+  .hero__description {
+    font-size: 14px;
+  }
+
+  .hero__decoration {
+    min-height: 320px;
+  }
+
+  .hero__circle {
+    width: 230px;
+    height: 230px;
+  }
+
+  .hero__circle-name {
+    font-size: 100px;
+  }
+
+  .hero__tag {
+    font-size: 11px;
+    padding: 9px 12px;
+  }
+
+  .hero__tag--top {
+    top: 30px;
+  }
+
+  .hero__tag--bottom {
+    bottom: 30px;
+  }
+}

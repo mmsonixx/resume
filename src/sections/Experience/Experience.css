@@ -1,0 +1,117 @@
+
+.experience__heading {
+  margin-bottom: 40px;
+}
+
+.experience__subtitle {
+  color: #a78bfa;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.experience__title {
+  font-size: 42px;
+  margin-top: 12px;
+}
+
+.experience__title span {
+  color: #a78bfa;
+}
+
+.experience__list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.experience__card {
+  padding: 30px;
+  background: #19191f;
+  border: 1px solid #30303a;
+  border-radius: 12px;
+}
+
+.experience__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.experience__number {
+  color: #a78bfa;
+  font-size: 13px;
+}
+
+.experience__position {
+  font-size: 25px;
+  margin-top: 8px;
+}
+
+.experience__company {
+  color: #a78bfa;
+  font-size: 15px;
+}
+
+.experience__period {
+  color: #a1a1aa;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.experience__card h4 {
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.experience__tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 25px;
+}
+
+.experience__tasks li {
+  color: #a1a1aa;
+  font-size: 14px;
+  padding-left: 18px;
+  position: relative;
+}
+
+.experience__tasks li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #a78bfa;
+}
+
+.experience__learned {
+  padding: 18px;
+  background: #22222b;
+  border-radius: 8px;
+}
+
+.experience__learned h4 {
+  color: #a78bfa;
+}
+
+.experience__learned p {
+  color: #a1a1aa;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .experience__top {
+    flex-direction: column;
+  }
+
+  .experience__card {
+    padding: 22px;
+  }
+
+  .experience__title {
+    font-size: 34px;
+  }
+}
