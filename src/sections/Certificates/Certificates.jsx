@@ -31,14 +31,14 @@ export const Certificates = () => (
           <span>HTML · CSS · SCSS · JavaScript</span>
         </div>
 
-        <a
-          className="certificates__button"
-          href="/certificates/frontend-certificate.pdf"
-          target="_blank"
-          rel="noreferrer"
-        >
-          View PDF <FiExternalLink />
-        </a>
+      <a
+  className="certificates__button"
+  href={`${import.meta.env.BASE_URL}certificates/frontend-certificate.pdf`}
+  target="_blank"
+  rel="noreferrer"
+>
+  View PDF <FiExternalLink />
+</a>
       </article>
     </Container>
   </section>
